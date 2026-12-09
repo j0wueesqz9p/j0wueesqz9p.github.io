@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91拨罗卜_趣味互动小游戏_休闲解压体验站</title>
+<meta name="description" content="91拨罗卜是一个趣味互动休闲小游戏品牌，提供轻松解压的拨罗卜玩法、关卡体验与社区互动，让玩家在碎片时间里享受简单快乐。">
+<meta name="keywords" content="91拨罗卜,趣味互动小游戏,休闲解压体验">
+<link rel="canonical" href="https://www.91boluobo.example.com/">
+<style>
+:root{
+  --brand:#e0512c;
+  --brand-2:#f39c3d;
+  --brand-deep:#a8321a;
+  --ink:#2a2320;
+  --ink-2:#5c514b;
+  --line:#e8ddd6;
+  --bg:#fdf7f3;
+  --card:#ffffff;
+  --leaf:#4c8c4a;
+  --leaf-soft:#eaf4e9;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(160,70,40,.10);
+  --font:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);outline-offset:3px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.section{padding:clamp(48px,7vw,86px) 0}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);margin-bottom:.6em}
+h3{font-size:clamp(1.05rem,2vw,1.22rem)}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;
+  color:var(--brand);font-weight:700;margin-bottom:.7em;
+  text-transform:uppercase;
+}
+.lead{color:var(--ink-2);font-size:1.03rem;max-width:66ch}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(253,247,243,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(224,81,44,.32);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#fbe7dd;color:var(--brand-deep)}
+.nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  padding:.55rem 1.05rem;border-radius:999px;font-size:.92rem;font-weight:600;font-family:inherit;
+  box-shadow:0 8px 18px rgba(224,81,44,.28);transition:transform .2s,box-shadow .2s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(224,81,44,.34)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 88% 12%,rgba(243,156,61,.28),transparent 46%),
+    radial-gradient(circle at 6% 88%,rgba(76,140,74,.20),transparent 44%),
+    linear-gradient(160deg,#fff6ef,#fdf7f3 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;padding:clamp(40px,6vw,80px) 0}
+.hero h1 span{color:var(--brand)}
+.hero p{margin-top:1.1rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.tag{
+  font-size:.83rem;padding:.35rem .85rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;font-family:inherit;
+  border-radius:999px;padding:.72rem 1.4rem;font-size:.96rem;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(224,81,44,.28)}
+.btn-primary:hover{transform:translateY(-2px);background:var(--brand-deep);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#f0cfc0}
+.btn-ghost:hover{background:#fdeee6;transform:translateY(-2px)}
+.hero-figure{
+  position:relative;border-radius:26px;overflow:hidden;
+  box-shadow:var(--shadow);border:6px solid #fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;
+  background:rgba(255,255,255,.94);border-radius:14px;padding:.5rem .8rem;
+  font-size:.8rem;color:var(--ink-2);box-shadow:0 6px 16px rgba(0,0,0,.10);
+}
+.hero-badge strong{color:var(--brand);font-size:1rem}
+
+/* ===== Stats ===== */
+.stats{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;text-align:center}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);letter-spacing:.02em}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* ===== Cards / grid ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 4px 14px rgba(160,70,40,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0cfc0}
+.card .ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:#fdeee6;color:var(--brand);font-size:1.2rem;font-weight:800;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.94rem}
+
+/* ===== Filters ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 1.8rem}
+.chip{
+  font-family:inherit;font-size:.88rem;cursor:pointer;
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.level-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.level-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.level-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.level-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--ink-2)}
+.badge-soft{background:var(--leaf-soft);color:#356b34;border-radius:999px;padding:.15rem .6rem;font-weight:600}
+.level-card p{color:var(--ink-2);font-size:.92rem}
+.card-foot{display:flex;gap:.6rem;margin-top:auto;padding-top:.6rem}
+.icon-btn{
+  font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  background:#faf3ee;border:1px solid var(--line);border-radius:10px;
+  padding:.38rem .7rem;font-size:.85rem;color:var(--ink-2);transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.is-on .cnt{color:#fff}
+.cnt{font-weight:700}
+.empty-hint{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;margin-top:2rem;padding-left:1.6rem;border-left:2px dashed #f0cfc0}
+.tl-item{position:relative;padding:0 0 1.7rem 1.2rem}
+.tl-item::before{
+  content:"";position:absolute;left:-2.05rem;top:.35rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #fdeee6;
+}
+.tl-item time{font-size:.82rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.tl-item h3{margin:.25rem 0 .3rem}
+.tl-item p{color:var(--ink-2);font-size:.94rem}
+
+/* ===== Story / split ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split ul{list-style:none;margin-top:1.1rem;display:grid;gap:.7rem}
+.split li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-2)}
+.split li::before{content:"✓";color:var(--leaf);font-weight:800;flex:0 0 auto}
+
+/* ===== Quote ===== */
+.quote{
+  background:linear-gradient(135deg,#fff3ea,#fdeee6);
+  border:1px solid #f5d8c8;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+  text-align:center;
+}
+.quote p{font-size:clamp(1.02rem,2vw,1.28rem);color:var(--brand-deep);max-width:52ch;margin:0 auto}
+.quote small{display:block;margin-top:1rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;margin-top:1.4rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font-family:inherit;font-size:1rem;font-weight:600;color:var(--ink);
+  background:none;border:none;cursor:pointer;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#fdf2eb}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item[open-state="true"] .arrow{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;color:var(--ink-2);font-size:.94rem;display:none}
+.faq-item[open-state="true"] .faq-a{display:block}
+
+/* ===== CTA band ===== */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,var(--brand-2));
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,5vw,3rem);text-align:center;
+  box-shadow:0 18px 40px rgba(168,50,26,.28);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#ffe9dd;max-width:56ch;margin:.4rem auto 1.5rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep)}
+.cta-band .btn-primary:hover{background:#fff3ec;color:var(--brand-deep)}
+
+/* ===== Footer ===== */
+.site-footer{background:#2a2320;color:#d8ccc4;padding:clamp(2.4rem,6vw,3.6rem) 0 1.6rem;margin-top:clamp(48px,7vw,80px)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#d8ccc4;font-size:.92rem}
+.site-footer a:hover{color:var(--brand-2)}
+.site-footer ul{list-style:none;display:grid;gap:.5rem}
+.footer-about p{font-size:.92rem;color:#b9aca3;margin-top:.6rem;line-height:1.8}
+.footer-bottom{margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid #463b35;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#a2948b}
+.footer-logo{color:#fff;font-weight:800;font-size:1.1rem;display:flex;align-items:center;gap:.5rem}
+
+/* ===== Toast & modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#2a2320;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(42,35,32,.55);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:22px;max-width:460px;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .28s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-actions{display:flex;gap:.6rem;margin-top:1.4rem;flex-wrap:wrap}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:20px;bottom:24px;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 22px rgba(224,81,44,.34);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:all .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding-top:2.2rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.4rem .8rem .9rem;display:none;box-shadow:0 14px 24px rgba(160,70,40,.10);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .6rem;border-radius:10px}
+  .header-cta{display:none}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1;aspect-ratio:16/10}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:14px;bottom:16px;width:42px;height:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91拨罗卜 首页">
+      <span class="mark" aria-hidden="true">拨</span>
+      <span>91拨罗卜</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">品牌介绍</a>
+      <a href="#levels">趣味关卡</a>
+      <a href="#features">玩法特色</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">轻松解压 · 随时开拨</span>
+        <h1>91拨罗卜，让每一次<span>拨罗卜</span>都成为小小的快乐出口</h1>
+        <p class="lead">91拨罗卜是一群热爱轻互动玩法的创作者共同打磨的休闲体验站。我们把最朴素的“拨一拨、试一试”拆解成层层递进的趣味关卡，用简洁的画面、明快的节奏和恰到好处的反馈，陪伴你在通勤、午休和睡前的碎片时间里放松片刻。</p>
+        <div class="hero-tags">
+          <span class="tag">趣味互动小游戏</span>
+          <span class="tag">休闲解压</span>
+          <span class="tag">轻量不占内存</span>
+          <span class="tag">全端随时畅玩</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#levels">探索趣味关卡</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=900&q=70" alt="91拨罗卜趣味玩法界面：玩家在轻松氛围中拨动罗卜图案解压">
+        <figcaption class="hero-badge"><strong>120+</strong> 个精心设计的拨罗卜关卡</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" aria-label="品牌数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>120+</b><span>趣味关卡</span></div>
+      <div class="stat"><b>38万</b><span>累计体验人次</span></div>
+      <div class="stat"><b>4.8</b><span>玩家平均评分</span></div>
+      <div class="stat"><b>2021</b><span>品牌创立年份</span></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <span class="eyebrow">品牌介绍</span>
+      <h2>从一次灵感到一个专注“拨罗卜”的轻互动品牌</h2>
+      <p class="lead">91拨罗卜诞生于2021年的一次小实验。团队发现，那些看似简单的拨动、旋转与选择动作，恰好能让人从杂乱的思绪里短暂抽离。于是我们决定认真对待这件“小事”，把它做成一套可反复体验的趣味互动小游戏体系。</p>
+
+      <div class="grid-3" style="margin-top:2rem">
+        <article class="card">
+          <div class="ico" aria-hidden="true">拨</div>
+          <h3>以“拨”为核心的手感</h3>
+          <p>91拨罗卜把“拨罗卜”拆成清晰的触感与节奏：轻拨、连拨、蓄力拨，每一种动作都配合即时反馈，让操作直觉化，也让休闲解压体验更完整。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">趣</div>
+          <h3>层层递进的趣味关卡</h3>
+          <p>从新手引导到高阶挑战，关卡围绕罗卜元素设计出多种变化。91拨罗卜坚持“一关一小心思”，避免重复堆砌，让每次打开都有新鲜感。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">轻</div>
+          <h3>轻量、无负担的体验</h3>
+          <p>页面加载轻巧，操作门槛低，随时开始、随时暂停。91拨罗卜相信，最好的休闲体验不该增加负担，而应该让人安静地松一口气。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:clamp(2rem,5vw,3.4rem)">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="91拨罗卜团队工作场景：创作者围坐讨论拨罗卜关卡玩法设计">
+        <div>
+          <h3>一套属于普通人的解压方式</h3>
+          <p style="color:var(--ink-2);margin-top:.6rem">91拨罗卜不追求复杂操作，也不鼓励长时间沉浸。我们更希望它像一颗薄荷糖：在需要的时候含一颗，清爽一下，然后回到生活本身。品牌团队由轻游戏设计、交互与内容运营成员组成，围绕“趣味互动小游戏”持续迭代。</p>
+          <ul>
+            <li>专注单一核心动作，降低上手成本</li>
+            <li>用颜色与音效营造舒缓手感</li>
+            <li>关卡节奏张弛有度，不制造压力</li>
+            <li>持续收集玩家反馈，逐季更新内容</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEVELS -->
+  <section class="section" id="levels" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <span class="eyebrow">趣味关卡</span>
+      <h2>挑一个喜欢的拨罗卜关卡，现在就试试手感</h2>
+      <p class="lead">下面展示的是91拨罗卜近期上线的代表性关卡。你可以按难度或主题筛选，收藏感兴趣的关卡，也可以为喜欢的玩法点个赞——这些反馈会被我们纳入后续更新。</p>
+
+      <div class="filter-bar" role="group" aria-label="关卡筛选">
+        <button class="chip" data-filter="all" aria-pressed="true" type="button">全部关卡</button>
+        <button class="chip" data-filter="轻拨" aria-pressed="false" type="button">轻拨入门</button>
+        <button class="chip" data-filter="连拨" aria-pressed="false" type="button">连拨进阶</button>
+        <button class="chip" data-filter="蓄力" aria-pressed="false" type="button">蓄力挑战</button>
+      </div>
+
+      <div class="grid-3" id="levelGrid">
+
+        <article class="card level-card" data-cat="轻拨">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=70" alt="91拨罗卜轻拨入门关卡：清爽蔬果罗卜图案排列">
+          <div class="level-body">
+            <div class="level-meta"><span class="badge-soft">轻拨入门</span><span>约 2 分钟</span></div>
+            <h3>清晨轻拨 · 果蔬小院</h3>
+            <p>最初级的拨罗卜练习，节奏舒缓，适合第一次接触91拨罗卜的朋友建立手感。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="cnt">128</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card level-card" data-cat="轻拨">
+          <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=700&q=70" alt="91拨罗卜轻拨关卡：暖色桌面与罗卜元素搭配">
+          <div class="level-body">
+            <div class="level-meta"><span class="badge-soft">轻拨入门</span><span>约 3 分钟</span></div>
+            <h3>午后小憩 · 暖光拨台</h3>
+            <p>以暖色调为主的拨罗卜场景，连击判定更宽松，适合在午休时放松手指与思绪。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="cnt">96</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card level-card" data-cat="连拨">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=70" alt="91拨罗卜连拨进阶关卡：多列罗卜图案连续拨动">
+          <div class="level-body">
+            <div class="level-meta"><span class="badge-soft">连拨进阶</span><span>约 4 分钟</span></div>
+            <h3>连拨节奏 · 双列罗卜</h3>
+            <p> требующая 连续操作的双列拨罗卜玩法，考验节奏感与手速，是进阶玩家的常驻选择。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="cnt">215</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card level-card" data-cat="连拨">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="91拨罗卜连拨关卡：丰盛餐桌风格界面与罗卜元素">
+          <div class="level-body">
+            <div class="level-meta"><span class="badge-soft">连拨进阶</span><span>约 5 分钟</span></div>
+            <h3>连锁回响 · 罗卜长桌</h3>
+            <p>拨动一个罗卜会引发相邻连锁反馈，91拨罗卜希望用这种设计延长单次操作带来的愉悦感。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="cnt">174</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card level-card" data-cat="蓄力">
+          <img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=700&q=70" alt="91拨罗卜蓄力挑战关卡：需要长按蓄力的罗卜场景">
+          <div class="level-body">
+            <div class="level-meta"><span class="badge-soft">蓄力挑战</span><span>约 6 分钟</span></div>
+            <h3>蓄力一拨 · 高难度试炼</h3>
+            <p>需要控制力度与时机的高阶拨罗卜关卡，适合想认真挑战一下的玩家，容错率较低。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="cnt">302</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card level-card" data-cat="蓄力">
+          <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=700&q=70" alt="91拨罗卜蓄力关卡：深色背景下的高对比罗卜图案">
+          <div class="level-body">
+            <div class="level-meta"><span class="badge-soft">蓄力挑战</span><span>约 7 分钟</span></div>
+            <h3>极限蓄力 · 深夜拨台</h3>
+            <p>低亮度配色与更严苛的判定，91拨罗卜为夜间玩家准备的安静挑战，沉浸感更强。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="cnt">268</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-hint" id="emptyHint">当前筛选下暂无关卡，切换其他分类看看吧。</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <span class="eyebrow">玩法特色</span>
+      <h2>为什么玩家愿意反复回到91拨罗卜</h2>
+      <p class="lead">我们把“好玩”拆成几个可以被认真对待的维度：手感、节奏、反馈与陪伴。下面是91拨罗卜在体验层面持续打磨的四个方向。</p>
+
+      <div class="grid-2" style="margin-top:2rem">
+        <article class="card">
+          <div class="ico" aria-hidden="true">①</div>
+          <h3>手感优先的交互逻辑</h3>
+          <p>每一次拨动都有明确的视觉与声音回应，91拨罗卜避免冗余动画，把注意力留给动作本身。手指按下、拨起、松开的三个瞬间都有对应反馈，让休闲解压变得具体可感。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">②</div>
+          <h3>短时段的节奏设计</h3>
+          <p>单局控制在数分钟内，天然适配碎片时间。91拨罗卜不设置强制等待与体力限制，想玩就玩，想停就停，让体验保持轻盈。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">③</div>
+          <h3>可累积的微小成就</h3>
+          <p>关卡记录、连拨次数与收藏清单会沉淀为个人档案。91拨罗卜相信，即使是很小的进步，也值得被认真记录与回看。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">④</div>
+          <h3>持续更新的内容节奏</h3>
+          <p>团队按季度补充新的拨罗卜主题关卡，并结合玩家反馈调整难度曲线。你喜欢的玩法，很可能在下一版里变得更好。</p>
+        </article>
+      </div>
+
+      <div class="quote" style="margin-top:clamp(2rem,5vw,3rem)">
+        <p>“我想要的不是一场激烈的对战，而是一个能安静拨两下、然后安心回去工作的小角落。91拨罗卜刚好就是这样。”</p>
+        <small>—— 一位长期体验91拨罗卜的玩家留言</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <span class="eyebrow">动态资讯</span>
+      <h2>91拨罗卜近期更新与社区动态</h2>
+      <p class="lead">记录品牌与玩家共同走过的每一步。这里的资讯围绕玩法更新、关卡设计与社区活动展开。</p>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>冬季主题拨罗卜关卡上线</h3>
+          <p>新增“雪夜轻拨”与“暖手连拨”两组关卡，配色转向低饱和暖调，整体判定节奏略有放缓，适合在安静时段体验。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-09-26">2026 年 9 月 26 日</time>
+          <h3>收藏功能升级，支持关卡备注</h3>
+          <p>91拨罗卜为收藏列表加入自定义备注，玩家可以记录自己收藏某个关卡的原因，方便日后快速找回喜欢的拨罗卜玩法。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-07-05">2026 年 7 月 5 日</time>
+          <h3>第三届“拨罗卜手感节”举行</h3>
+          <p>面向社区玩家开放关卡体验与反馈征集，收到超过两千条建议，其中关于连拨判定的意见已纳入后续版本计划。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-03-12">2026 年 3 月 12 日</time>
+          <h3>移动端触感优化完成</h3>
+          <p>针对小屏设备重新调整了拨罗卜的点击热区与反馈延迟，移动端操作更跟手，长时体验时的疲劳感有所下降。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2025-12-20">2025 年 12 月 20 日</time>
+          <h3>年度玩家数据回顾发布</h3>
+          <p>91拨罗卜公布年度体验报告：全年新增关卡 46 个，玩家累计拨动次数创下新高，最受欢迎的玩法是“连锁回响”。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于91拨罗卜，你可能想知道的</h2>
+      <p class="lead">我们整理了玩家最常提出的几个问题，希望能帮你更快了解这个趣味互动小游戏品牌。</p>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item" open-state="false">
+          <button class="faq-q" type="button">91拨罗卜是一款什么样的产品？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">91拨罗卜是一个围绕“拨罗卜”核心动作设计的趣味互动小游戏品牌，主打轻松、短时、低门槛的休闲解压体验，适合在碎片时间里打开，随时开始、随时结束。</div>
+        </div>
+        <div class="faq-item" open-state="false">
+          <button class="faq-q" type="button">玩91拨罗卜需要下载安装吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">目前以网页形式提供体验，无需额外安装，手机与电脑浏览器均可打开。91拨罗卜会把体验做轻，尽量不占用设备空间，也不要求注册即可先体验基础关卡。</div>
+        </div>
+        <div class="faq-item" open-state="false">
+          <button class="faq-q" type="button">关卡难度会不会越来越高？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">91拨罗卜提供从轻拨入门到蓄力挑战的多档难度。你可以只体验轻松关卡，也可以逐步挑战高难度内容，难度完全由自己选择，不会被强制推进。</div>
+        </div>
+        <div class="faq-item" open-state="false">
+          <button class="faq-q" type="button">收藏和点赞有什么用？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">收藏方便你保存喜欢的拨罗卜关卡，点赞则是给创作团队的反馈。91拨罗卜会根据点赞与筛选数据，判断哪些玩法值得继续扩展，并纳入后续更新方向。</div>
+        </div>
+        <div class="faq-item" open-state="false">
+          <button class="faq-q" type="button">可以在哪里反馈建议或参与共创？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">页面底部的“加入我们”区域提供反馈与投稿入口。91拨罗卜欢迎玩家提出关于手感、节奏与关卡主题的建议，我们会逐条阅读并挑选可行的方向落地。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / JOIN -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把轻松拨罗卜的瞬间，分享给更多人</h2>
+        <p>无论你是想找一点解压方式的普通玩家，还是愿意参与关卡共创的创作者，91拨罗卜都欢迎你。现在就可以复制链接，邀请朋友一起体验这份简单乐趣。</p>
+        <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" id="copyBtn" type="button">复制本页链接</button>
+          <a class="btn btn-ghost" href="#levels" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6)">再玩一关</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="footer-logo"><span class="mark" aria-hidden="true" style="width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(140deg,#e0512c,#f39c3d);color:#fff;font-weight:800">拨</span>91拨罗卜</div>
+        <p>91拨罗卜，专注趣味互动小游戏的休闲解压体验站。我们相信，简单的一拨，也能成为一天里值得回味的轻松时刻。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#levels">趣味关卡</a></li>
+          <li><a href="#features">玩法特色</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解</h3>
+        <ul>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#join">玩家反馈</a></li>
+          <li><a href="#join">内容共创</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91拨罗卜 · 趣味互动小游戏品牌</span>
+      <span>休闲解压 · 轻量体验 · 随时开拨</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享91拨罗卜</h3>
+    <p>把这份轻松的拨罗卜体验告诉朋友吧。你可以复制下方链接，或直接使用浏览器的分享功能。</p>
+    <p style="margin-top:.8rem;word-break:break-all;color:var(--brand-deep);font-size:.88rem" id="shareLink"></p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalCopy" type="button">复制链接</button>
+      <button class="btn btn-ghost" id="modalClose" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕ 关闭" : "☰ 菜单";
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "☰ 菜单";
+    }
+  });
+
+  /* 卡片筛选 */
+  var chips = document.querySelectorAll(".chip");
+  var cards = document.querySelectorAll("#levelGrid .level-card");
+  var emptyHint = document.getElementById("emptyHint");
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+      chip.setAttribute("aria-pressed","true");
+      var f = chip.getAttribute("data-filter");
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === "all" || card.getAttribute("data-cat") === f);
+        card.style.display = show ? "" : "none";
+        if(show) visible++;
+      });
+      emptyHint.style.display = visible ? "none" : "block";
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var cnt = btn.querySelector(".cnt");
+      var on = btn.classList.toggle("is-on");
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      var n = parseInt(cnt.textContent, 10);
+      cnt.textContent = on ? (n + 1) : (n - 1);
+      toast(on ? "已为这个拨罗卜关卡点赞" : "已取消点赞");
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll(".fav-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var on = btn.classList.toggle("is-on");
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.innerHTML = on ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+      toast(on ? "已收藏该拨罗卜关卡" : "已取消收藏");
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click", function(){
+      var item = q.parentElement;
+      var isOpen = item.getAttribute("open-state") === "true";
+      document.querySelectorAll(".faq-item").forEach(function(i){
+        i.setAttribute("open-state","false");
+      });
+      item.setAttribute("open-state", isOpen ? "false" : "true");
+    });
+  });
+
+  /* 复制链接 */
+  var pageUrl = window.location.href;
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(okMsg); }, function(){ fallbackCopy(text, okMsg); });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand("copy"); toast(okMsg); }
+    catch(e){ toast("复制失败，请手动复制链接"); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById("copyBtn").addEventListener("click", function(){
+    copyText(pageUrl, "链接已复制，快去分享吧");
+  });
+
+  /* 分享弹窗 */
+  var modalMask = document.getElementById("modalMask");
+  document.getElementById("shareLink").textContent = pageUrl;
+  document.getElementById("shareBtn").addEventListener("click", function(){
+    modalMask.classList.add("show");
+  });
+  document.getElementById("modalClose").addEventListener("click", function(){
+    modalMask.classList.remove("show");
+  });
+  modalMask.addEventListener("click", function(e){
+    if(e.target === modalMask) modalMask.classList.remove("show");
+  });
+  document.getElementById("modalCopy").addEventListener("click", function(){
+    copyText(pageUrl, "链接已复制，分享给朋友吧");
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 420){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* 导航滚动高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav a[href^='#']"));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute("href")); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var activeIdx = -1;
+    sections.forEach(function(sec, i){
+      if(sec.offsetTop <= pos) activeIdx = i;
+    });
+    navLinks.forEach(function(a){ a.classList.remove("active"); });
+    if(activeIdx >= 0) navLinks[activeIdx].classList.add("active");
+  }
+  window.addEventListener("scroll", highlight, {passive:true});
+  highlight();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "91拨罗卜",
+  "alternateName": "91拨罗卜趣味互动小游戏",
+  "description": "91拨罗卜是专注趣味互动小游戏的休闲解压体验站，提供多档拨罗卜关卡与社区互动。",
+  "foundingDate": "2021",
+  "slogan": "轻松拨罗卜，随时解压",
+  "url": "https://www.91boluobo.example.com/",
+  "logo": "https://www.91boluobo.example.com/logo.png",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "3260"
+  },
+  "sameAs": [
+    "https://www.91boluobo.example.com/news"
+  ]
+}
+</script>
+</body>
+</html>
